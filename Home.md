@@ -1,5 +1,9 @@
 Welcome to the wekan-gogs wiki!
 
-### News about Gogs/Gitea
+### Status
 
-* [Gitea: Open source, self-hosted GitHub alternative](https://news.ycombinator.com/item?id=17006503)
+Currently Wekan only works with Gogs, not Gitea.
+
+### News
+
+* [HN: Gitea: Open source, self-hosted GitHub alternative](https://news.ycombinator.com/item?id=17006503)
